@@ -1,8 +1,2 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Gemini-Clone
+A sleek and responsive Google Gemini clone featuring an AI-powered chatbot interface. Built with modern web technologies, it supports real-time conversations, theme toggling, and chat history. Ideal for learning conversational UI/UX and integrating AI APIs like OpenAI or Gemini.
